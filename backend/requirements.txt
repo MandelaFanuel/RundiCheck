@@ -1,0 +1,54 @@
+# Django & REST Framework
+Django==4.2.7
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.0
+
+# Database
+psycopg2-binary==2.9.9
+
+# Security & Headers
+django-cors-headers==4.3.1
+
+# Environment
+python-dotenv==1.0.0
+
+# Production Server
+gunicorn==21.2.0
+daphne==4.1.2
+channels==4.1.0
+pywebpush
+
+
+# Image Processing
+Pillow==10.1.0
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+
+# Code Quality
+black==23.11.0
+flake8==6.1.0
+
+# Django Dependencies
+asgiref==3.11.1
+sqlparse==0.5.5
+pytz==2026.2
+
+# JWT
+PyJWT==2.12.1
+
+# Testing Dependencies
+iniconfig==2.3.0
+pluggy==1.6.0
+packaging==26.2
+
+# Code Quality Dependencies
+click==8.4.0
+mccabe==0.7.0
+pycodestyle==2.11.1
+pyflakes==3.1.0
+mypy_extensions==1.1.0
+pathspec==1.1.1
+platformdirs==4.9.6
+

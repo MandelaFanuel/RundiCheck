@@ -1,0 +1,73 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# ==========================================
+# Django
+# ==========================================
+db.sqlite3
+*.sqlite3
+media/
+staticfiles/
+
+# ==========================================
+# Variables d'environnement et secrets
+# ==========================================
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# Autoriser les fichiers exemples
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Clés et certificats
+*.pem
+*.key
+*.crt
+
+# ==========================================
+# Node.js
+# ==========================================
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Builds et caches
+# ==========================================
+dist/
+build/
+.cache/
+coverage/
+*.log
+
+# ==========================================
+# IDE et éditeurs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Système d'exploitation
+# ==========================================
+.DS_Store
+Thumbs.db
